@@ -1,7 +1,5 @@
 require('dotenv').config();
 
-console.log('Environment variables loaded: ', process.env);
-
 // Make sure the value of variable not same as example
 let isPassed = true;
 if (process.env.API_PUBLIC_KEY === 'pk_live_change_me_or_generate_in_dashboard') {
