@@ -1,4 +1,5 @@
-require('dotenv').config();
+require('./env-loader');
+
 const express = require('express');
 const session = require('express-session');
 const cors = require('cors');
